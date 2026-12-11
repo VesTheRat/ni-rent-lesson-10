@@ -46,4 +46,5 @@ Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
 
+Anna Haponik
 """
