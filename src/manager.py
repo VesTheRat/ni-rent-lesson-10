@@ -133,6 +133,11 @@ class Manager:
         -------
         Apartment or None
             Matching Apartment instance or None if not found.
+
+        Example
+        -------
+            >>> manager = Manager(Parameters())
+            >>> manager.get_apartment("apt-1")
         """
         return self.apartments.get(apartment_key, None)
 
@@ -160,6 +165,11 @@ class Manager:
         ------
         ValueError
             If month is provided and is outside the 1-12 range.
+
+        Example
+        -------
+            >>> manager = Manager(Parameters())
+            >>> manager.get_apartment_costs("apt-1", year=2023, month=5)
         """
         if month is not None and (month < 1 or month > 12):
             raise ValueError("Month must be between 1 and 12")
@@ -288,6 +298,11 @@ class Manager:
         ------
         ValueError
             If month is outside the 1-12 range.
+
+        Example
+        -------
+            >>> manager = Manager(Parameters())
+            >>> manager.get_debtors("apt-1", 2023, 5)
         """
         if month < 1 or month > 12:
             raise ValueError("Month must be between 1 and 12")
